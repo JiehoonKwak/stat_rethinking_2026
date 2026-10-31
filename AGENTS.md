@@ -1,6 +1,6 @@
 # Repository Instructions
 
-Read [STATE.md](STATE.md) for the local curriculum, current evidence limits, and
+[STATE.md](STATE.md) holds the local curriculum, current evidence limits and
 next study step. The root README is preserved upstream course material.
 
 ## Purpose
@@ -27,16 +27,10 @@ Rethinking lecture, chapter, script, or homework problem when useful.
 
 ## NotebookLM
 
-The NotebookLM CLI is available in this environment. Use the `notebooklm` skill
-or CLI when the task involves NotebookLM sources, summaries, Q&A, artifacts, or
-adding course materials.
-
-Read [source access](docs/source-access.md#notebooklm) for the previously recorded
-notebook and sources; recheck them before relying on live availability.
-
-Before relying on NotebookLM output, verify important claims against the local
-course files, source PDFs, scripts, or primary genomics methods papers. Treat
-NotebookLM as a retrieval and synthesis aid, not as the source of truth.
+[Source access](docs/source-access.md#notebooklm) records the course notebook
+and its sources; recheck them before relying on live availability. NotebookLM
+is a retrieval and synthesis aid: verify important claims against the local
+course files, source PDFs, scripts or primary genomics methods papers.
 
 ## Local Source Material
 
