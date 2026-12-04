@@ -54,7 +54,3 @@ interactive comparisons.
 
 [Curriculum maintenance](docs/curriculum-maintenance.md) owns the publication
 workflow and evidence limits; edit canonical Markdown before regenerating HTML.
-
-## Cloud
-
-A hosted cloud VM ([cloud work](https://github.com/JiehoonKwak/jstack/blob/main/docs/agents/cloud-work.md)) gets only the course material: `projects/`, `site/`, `book/` and `SPEC.md` are excluded through `.git/info/exclude`. The course scripts and Stan models run there with R, CmdStan and the R packages the scripts import, including `rethinking`.
